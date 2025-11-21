@@ -10,7 +10,7 @@
   const app = express();
   const db = new Database('postman.db');
 
-  app.use(cors());
+  app.use(cors(*));
   app.use(express.json());
 
   // Initialize database
